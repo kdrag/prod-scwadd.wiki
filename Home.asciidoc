@@ -13,24 +13,25 @@ SCWADD then deletes the data access authorization by the user
 In the end of the tranaction, SCWADD generates a CSV file for download directly from separately accessible directory
 The user energy usage data is accessible by a username/password access to the {Configured SCWADD URL}/output directory
 Articles
-. Quick Start
-. Introduction
-. What is Green Button?
-. What is PG&E’s ShareMyData?
-. What is SCWADD – ShareMyData Client Web Application Data Download
-. Why SCWADD
-. Interacting with SMD with SCWADD
-. Basics of ShareMyData
-. SCWADD and ShareMyData
-. Client Design in General
-. Authentication
-. Authorization
-. Data Access
-. Client Application (SCWADD) Technology
-. Execution Environment
-. OAuth2 authorization and token management
-. TLS1.2 Transport Layer Security for Data Access
-. SCWADD in Detail
-. Registering to use SMD API
-. Testing SCWADD Instance for PG&E Approval
-. Performing the SMD Test
+
+* Quick Start
+* Introduction
+* What is Green Button?
+* What is PG&E’s ShareMyData?
+* What is SCWADD – ShareMyData Client Web Application Data Download
+* Why SCWADD
+* Interacting with SMD with SCWADD
+* Basics of ShareMyData
+* SCWADD and ShareMyData
+* Client Design in General
+* Authentication
+* Authorization
+* Data Access
+* Client Application (SCWADD) Technology
+* Execution Environment
+* OAuth2 authorization and token management
+* TLS1.2 Transport Layer Security for Data Access
+* SCWADD in Detail
+* Registering to use SMD API
+* Testing SCWADD Instance for PG&E Approval
+* * Performing the SMD Test
