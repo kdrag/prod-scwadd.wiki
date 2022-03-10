@@ -1,5 +1,3 @@
-# Quick Start
-
 The following prerequisite conditions are assumed:
 
 * Amazon AWS is the installation account.
