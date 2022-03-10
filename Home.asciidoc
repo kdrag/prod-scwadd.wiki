@@ -16,22 +16,22 @@ Articles
 
 * Quick Start
 * Introduction
-* What is Green Button?
-* What is PG&E’s ShareMyData?
-* What is SCWADD – ShareMyData Client Web Application Data Download
-* Why SCWADD
+*  What is Green Button?
+*  What is PG&E’s ShareMyData?
+*  What is SCWADD – ShareMyData Client Web Application Data Download
+*  Why SCWADD
 * Interacting with SMD with SCWADD
-* Basics of ShareMyData
-* SCWADD and ShareMyData
+*  Basics of ShareMyData
+*  SCWADD and ShareMyData
 * Client Design in General
-* Authentication
-* Authorization
-* Data Access
+*  Authentication
+*  Authorization
+*  Data Access
 * Client Application (SCWADD) Technology
-* Execution Environment
-* OAuth2 authorization and token management
-* TLS1.2 Transport Layer Security for Data Access
-* SCWADD in Detail
+*  Execution Environment
+*  OAuth2 authorization and token management
+*  TLS1.2 Transport Layer Security for Data Access
+*  SCWADD in Detail
 * Registering to use SMD API
 * Testing SCWADD Instance for PG&E Approval
-* * Performing the SMD Test
+*  Performing the SMD Test
