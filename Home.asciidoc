@@ -14,10 +14,12 @@ For more on ShareMyData in general, please read Basics of ShareMyData first.
 * SCWADD then deletes the data access authorization by the user
 * In the end of the tranaction, SCWADD generates a CSV file for download directly from separately accessible directory
 * The user energy usage data is accessible by a username/password access to the {Configured SCWADD URL}/output directory
-Articles
 
-## Quick Start
+## Articles
+
 ----
+Quick Start
+
 Introduction
 * What is Green Button?
 * What is PG&E’s ShareMyData?
