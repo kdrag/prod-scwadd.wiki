@@ -30,7 +30,7 @@
 [whatisscwadd]:https://github.com/kdrag/prod-scwadd/wiki/What-is-SCWADD---ShareMyData-Client-Web-Application-for-Data-Download
 [whyscwadd]:https://github.com/kdrag/prod-scwadd/wiki/Why-SCWADD
 [interactingwithsmd]:https://github.com/kdrag/prod-scwadd/wiki/Interacting-with-SMD-using-SCWADD
-[basicsofsmd]:https://github.com/kdrag/prod-scwadd/wiki
+[basicsofsmd]:https://github.com/kdrag/prod-scwadd/wiki/Basics-of-ShareMyData
 [scwaddandsmd]:https://github.com/kdrag/prod-scwadd/wiki
 [clientdesign]:https://github.com/kdrag/prod-scwadd/wiki
 [authentication]:https://github.com/kdrag/prod-scwadd/wiki
