@@ -13,6 +13,14 @@
 > * [Authentication][authorization]
 > * [Authorization][authentication]
 > * [Data Access][dataaccess]
+* [Client Application (SCWADD) Technology][clientapplicationtechnology]
+> * [Execution Environment][executionenvironment]
+> * [OAuth2 Authorization and Token Management][oauth2]
+> * [TLS1.2 Transport Layer Security for Data Access][tls12]
+> * [SCWADD in Detail][scwadddetail]
+> * [Registering to use SMD API][registeringsmd]
+* [Testing SCWADD Instance for PG&E Approval][testingscwadd]
+> * [Performing the SMD Teset][performingtest]
 
 [home]: https://github.com/kdrag/prod-scwadd/wiki
 [quickstart]: https://github.com/kdrag/prod-scwadd/wiki/Quickstart
@@ -28,5 +36,16 @@
 [authentication]:https://github.com/kdrag/prod-scwadd/wiki
 [authorization]:https://github.com/kdrag/prod-scwadd/wiki
 [dataaccess]:https://github.com/kdrag/prod-scwadd/wiki
+[clientapplicationtechnology]:https://github.com/kdrag/prod-scwadd/wiki
+[executionenvironment]:https://github.com/kdrag/prod-scwadd/wiki
+[oauth2]:https://github.com/kdrag/prod-scwadd/wiki
+[tls12]:https://github.com/kdrag/prod-scwadd/wiki
+[scwadddetail]:https://github.com/kdrag/prod-scwadd/wiki
+[registeringsmd]:https://github.com/kdrag/prod-scwadd/wiki
+[testingscwadd]:https://github.com/kdrag/prod-scwadd/wiki
+[performingtest]:https://github.com/kdrag/prod-scwadd/wiki
+
+
+
 
 
