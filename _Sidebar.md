@@ -35,7 +35,7 @@
 [clientdesign]:https://github.com/kdrag/prod-scwadd/wiki/Client-Design-in-General
 [authentication]:https://github.com/kdrag/prod-scwadd/wiki/Authentication
 [authorization]:https://github.com/kdrag/prod-scwadd/wiki/Authorization
-[dataaccess]:https://github.com/kdrag/prod-scwadd/wiki
+[dataaccess]:https://github.com/kdrag/prod-scwadd/wiki/Data-Access
 [clientapplicationtechnology]:https://github.com/kdrag/prod-scwadd/wiki
 [executionenvironment]:https://github.com/kdrag/prod-scwadd/wiki
 [oauth2]:https://github.com/kdrag/prod-scwadd/wiki
