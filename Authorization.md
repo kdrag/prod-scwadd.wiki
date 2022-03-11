@@ -1,0 +1,1 @@
+PG&E’s SMD employs several modes of authorization. SCWADD leverages the OAuth2 based authorization, specifically that of authorization code grant type. This type of OAuth2 based authorization is also called the “Click-Through” authorization path or flow in SMD, implemented in 2018 by PG&E.
