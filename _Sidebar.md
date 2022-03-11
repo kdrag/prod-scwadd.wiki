@@ -43,7 +43,7 @@
 [scwadddetail]:https://github.com/kdrag/prod-scwadd/wiki/SCWADD-in-Detail
 [registeringsmd]:https://github.com/kdrag/prod-scwadd/wiki/Registering-to-use-SMD-API
 [testingscwadd]:https://github.com/kdrag/prod-scwadd/wiki/Testing-SCWADD-Instance-for-PG&E-Approval
-[performingtest]:https://github.com/kdrag/prod-scwadd/wiki
+[performingtest]:https://github.com/kdrag/prod-scwadd/wiki/Performing-the-SMD-Test
 
 
 
