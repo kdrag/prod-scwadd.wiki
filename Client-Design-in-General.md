@@ -2,7 +2,7 @@ Any application that is a client to SMD, whether it be web application or native
 
 ## Articles
 ----
-> * Authentication
-> * Authorization
-> * Data Access
+* Authentication
+* Authorization
+* Data Access
 ----
