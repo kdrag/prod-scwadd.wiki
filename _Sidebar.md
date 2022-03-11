@@ -20,7 +20,7 @@
 > * [SCWADD in Detail][scwadddetail]
 > * [Registering to use SMD API][registeringsmd]
 * [Testing SCWADD Instance for PG&E Approval][testingscwadd]
-> * [Performing the SMD Teset][performingtest]
+> * [Performing the SMD Test][performingtest]
 
 [home]: https://github.com/kdrag/prod-scwadd/wiki
 [quickstart]: https://github.com/kdrag/prod-scwadd/wiki/Quickstart
