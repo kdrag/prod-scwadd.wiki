@@ -4,9 +4,11 @@ In order to use the whole set of SMD API, it is necessary for any organization u
 PG&E requires would be data access external parties to register with PG&E before being allowed to use the SMD API. This registration process begins at the third party portal site. Select the Register link, and it will take you step-by-step through the registration process. This registration process enables PG&E to vet the third party registrant, as well as give it ability to revoke at any time the access granted to SMD APIs.
 
 ## User Information Input
+
 The following is a screenshot of the third party registration page for SMD.
 
-
+![Reg1](https://wordpress.dataxchange.us/wp-content/uploads/2022/03/image.png)
+![Reg2](https://wordpress.dataxchange.us/wp-content/uploads/2022/03/image-2.png)
 
 ### Type of User:
 This field indicates one of four types of roles a third party may take when interacting with SMD API. SCWADD users need to select Standard User type. This type covers energy service providers of all types, including solar, battery, EV, etc.
