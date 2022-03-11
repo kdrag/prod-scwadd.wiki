@@ -34,7 +34,7 @@
 [scwaddandsmd]:https://github.com/kdrag/prod-scwadd/wiki/SCWADD-and-ShareMyData
 [clientdesign]:https://github.com/kdrag/prod-scwadd/wiki/Client-Design-in-General
 [authentication]:https://github.com/kdrag/prod-scwadd/wiki/Authentication
-[authorization]:https://github.com/kdrag/prod-scwadd/wiki
+[authorization]:https://github.com/kdrag/prod-scwadd/wiki/Authorization
 [dataaccess]:https://github.com/kdrag/prod-scwadd/wiki
 [clientapplicationtechnology]:https://github.com/kdrag/prod-scwadd/wiki
 [executionenvironment]:https://github.com/kdrag/prod-scwadd/wiki
