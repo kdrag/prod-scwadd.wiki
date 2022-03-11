@@ -36,7 +36,5 @@ The purpose of this testing is to show that a client application, SCWADD, can su
 
 ## Articles
 ----
-* 
-***
-Performing the SMD Test
+* Performing the SMD Test
 ----
