@@ -42,7 +42,7 @@
 [tls12]:https://github.com/kdrag/prod-scwadd/wiki/TLS1.2-Transport-Layer-Security-for-Data-Access
 [scwadddetail]:https://github.com/kdrag/prod-scwadd/wiki/SCWADD-in-Detail
 [registeringsmd]:https://github.com/kdrag/prod-scwadd/wiki/Registering-to-use-SMD-API
-[testingscwadd]:https://github.com/kdrag/prod-scwadd/wiki
+[testingscwadd]:https://github.com/kdrag/prod-scwadd/wiki/Testing-SCWADD-Instance-for-PG&E-Approval
 [performingtest]:https://github.com/kdrag/prod-scwadd/wiki
 
 
