@@ -32,7 +32,7 @@
 [interactingwithsmd]:https://github.com/kdrag/prod-scwadd/wiki/Interacting-with-SMD-using-SCWADD
 [basicsofsmd]:https://github.com/kdrag/prod-scwadd/wiki/Basics-of-ShareMyData
 [scwaddandsmd]:https://github.com/kdrag/prod-scwadd/wiki/SCWADD-and-ShareMyData
-[clientdesign]:https://github.com/kdrag/prod-scwadd/wiki
+[clientdesign]:https://github.com/kdrag/prod-scwadd/wiki/Client-Design-in-General
 [authentication]:https://github.com/kdrag/prod-scwadd/wiki
 [authorization]:https://github.com/kdrag/prod-scwadd/wiki
 [dataaccess]:https://github.com/kdrag/prod-scwadd/wiki
