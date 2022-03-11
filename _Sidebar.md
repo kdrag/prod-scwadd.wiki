@@ -27,7 +27,7 @@
 [introduction]: https://github.com/kdrag/prod-scwadd/wiki/Introduction
 [greenbutton]:https://github.com/kdrag/prod-scwadd/wiki/What-is-Green-Button%3F
 [sharemydata]:https://github.com/kdrag/prod-scwadd/wiki/What-is-PG&E's-ShareMyData
-[whatisscwadd]:https://github.com/kdrag/prod-scwadd/wiki
+[whatisscwadd]:https://github.com/kdrag/prod-scwadd/wiki/What-is-SCWADD---ShareMyData-Client-Web-Application-for-Data-Download
 [whyscwadd]:https://github.com/kdrag/prod-scwadd/wiki
 [interactingwithsmd]:https://github.com/kdrag/prod-scwadd/wiki
 [basicsofsmd]:https://github.com/kdrag/prod-scwadd/wiki
