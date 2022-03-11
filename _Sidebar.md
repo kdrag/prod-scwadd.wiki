@@ -38,7 +38,7 @@
 [dataaccess]:https://github.com/kdrag/prod-scwadd/wiki/Data-Access
 [clientapplicationtechnology]:https://github.com/kdrag/prod-scwadd/wiki/Client-Application-(SCWADD)-Technology
 [executionenvironment]:https://github.com/kdrag/prod-scwadd/wiki/Execution-Environment
-[oauth2]:https://github.com/kdrag/prod-scwadd/wiki
+[oauth2]:https://github.com/kdrag/prod-scwadd/wiki/OAuth2-authorization-and-token-management
 [tls12]:https://github.com/kdrag/prod-scwadd/wiki
 [scwadddetail]:https://github.com/kdrag/prod-scwadd/wiki
 [registeringsmd]:https://github.com/kdrag/prod-scwadd/wiki
