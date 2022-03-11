@@ -40,7 +40,7 @@
 [executionenvironment]:https://github.com/kdrag/prod-scwadd/wiki/Execution-Environment
 [oauth2]:https://github.com/kdrag/prod-scwadd/wiki/OAuth2-authorization-and-token-management
 [tls12]:https://github.com/kdrag/prod-scwadd/wiki/TLS1.2-Transport-Layer-Security-for-Data-Access
-[scwadddetail]:https://github.com/kdrag/prod-scwadd/wiki
+[scwadddetail]:https://github.com/kdrag/prod-scwadd/wiki/SCWADD-in-Detail
 [registeringsmd]:https://github.com/kdrag/prod-scwadd/wiki
 [testingscwadd]:https://github.com/kdrag/prod-scwadd/wiki
 [performingtest]:https://github.com/kdrag/prod-scwadd/wiki
