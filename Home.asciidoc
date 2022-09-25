@@ -1,7 +1,7 @@
 # ShareMyData Client Web Application Data Download (SCWADD)
 https://github.com/kdrag/prod-scwadd
 
-Most up-to-date content is at https://wordpress.dataxchange.us[here]
+Most up-to-date content is at https://wordpress.dataxchange.us/docs/sharemydata-client-web-application-data-download/[here]
 
 This repository contains an implementation of a model NodeJS application that interacts with PG&E’s ShareMyData (SMD) platform, to facilitate download of a PG&E customer user energy data from the utility’s data access API service. The data access is done in the role of a third party data access client, and PG&E is acting as the data custodian for the customer, also referred to as the user.
 
